@@ -1,0 +1,36 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# ---- Node / frontend ----
+node_modules/
+dist/
+.vite/
+npm-debug.log*
+
+# ---- Database / runtime ----
+*.db
+*.sqlite3
+
+# ---- Environment / secrets ----
+.env
+.env.*
+!.env.example
+tunnel_config.json
+
+# ---- Bundled tunnel binaries (re-download from ngrok/cloudflared) ----
+backend/bin/
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log

@@ -1,0 +1,87 @@
+:root {
+  --pl-accent: #00d4ff;
+  --pl-accent-dim: rgba(0, 212, 255, 0.15);
+  --pl-bg: #0a0e1a;
+  --pl-bg-soft: #131826;
+  --pl-border: #1f2940;
+  --pl-text-dim: #6b7a99;
+}
+
+html.dark {
+  --el-color-primary: #00d4ff;
+  --el-color-primary-light-3: #33ddff;
+  --el-color-primary-light-5: #66e6ff;
+  --el-color-primary-light-7: #99efff;
+  --el-color-primary-light-8: #b3f4ff;
+  --el-color-primary-light-9: #ccf9ff;
+  --el-color-primary-dark-2: #00a8cc;
+  --el-bg-color: #131826;
+  --el-bg-color-page: #0a0e1a;
+  --el-bg-color-overlay: #1a2030;
+  --el-border-color: #1f2940;
+  --el-border-color-light: #1f2940;
+  --el-border-color-lighter: #161b2a;
+  --el-fill-color-blank: #131826;
+  --el-text-color-primary: #e6edf3;
+  --el-text-color-regular: #b6c2cf;
+}
+
+* { box-sizing: border-box; }
+html, body, #app { height: 100%; margin: 0; }
+body {
+  background: var(--pl-bg);
+  color: #e6edf3;
+  font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  font-size: 14px;
+}
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: #2a3556; border-radius: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+
+.pl-card {
+  background: rgba(19, 24, 38, 0.85);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--pl-border);
+  border-radius: 12px;
+  padding: 16px 18px;
+  box-shadow: 0 4px 24px rgba(0, 212, 255, 0.06);
+}
+
+.pl-term {
+  font-family: 'Courier New', monospace;
+  color: #00d4ff;
+  text-shadow: 0 0 8px rgba(0, 212, 255, 0.4);
+}
+
+.pl-page-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0 0 4px;
+  color: #e6edf3;
+}
+.pl-page-sub {
+  color: var(--pl-text-dim);
+  font-size: 13px;
+  margin: 0 0 18px;
+}
+
+@keyframes flash-in {
+  0% { background: var(--pl-accent-dim); border-color: var(--pl-accent); }
+  100% { background: var(--pl-bg-soft); }
+}
+.flash-in { animation: flash-in 1.6s ease-out; }
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; box-shadow: 0 0 0 0 rgba(0, 212, 255, 0.5); }
+  50% { opacity: 0.6; box-shadow: 0 0 0 5px rgba(0, 212, 255, 0); }
+}
+.live-dot {
+  width: 8px; height: 8px; border-radius: 50%;
+  background: var(--pl-accent);
+  animation: pulse-dot 1.6s infinite;
+  display: inline-block;
+}
+
+.feed-enter-active { transition: all 0.45s ease; }
+.feed-enter-from { opacity: 0; transform: translateY(-14px); }

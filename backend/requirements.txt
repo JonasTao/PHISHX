@@ -1,0 +1,9 @@
+fastapi>=0.115
+uvicorn>=0.30
+wsproto>=1.2
+sqlalchemy>=2.0
+pyjwt>=2.8
+python-multipart>=0.0.9
+# 真实页面克隆（可选；安装后须执行 `python -m playwright install chromium`）
+playwright>=1.40
+beautifulsoup4>=4.12
